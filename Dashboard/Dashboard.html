@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Exam Portal Admin Dashboard</title>
+
+    <!-- Favicon & App Icons -->
+    <link rel="shortcut icon" href="Assets/favicon_io (1)/favicon.ico" type="image/x-icon">
+    <!--Stylesheet-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="Admin.css" />
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="assets/logo.png" alt="School Logo" />
+            <h2>Exam Portal</h2>
+        </div>
+        <ul>
+            <li class="active" data-page="dashboard"><i class="fa fa-dashboard"></i> Dashboard</li>
+            <li data-page="exams"><i class="fa fa-desktop"></i> Exams</li>
+            <li data-page="students"><i class="fa fa-users"></i> Students</li>
+            <li data-page="questions"><i class="fa fa-book-open"></i> Questions</li>
+            <li data-page="results"><i class="fa fa-database"></i> Results</li>
+            <li data-page="settings"><i class="fa fa-cog"></i> Settings</li>
+            <li data-page="logout"><a href="index.html"></a><i class="fa fa-sign-out"></i> Logout</li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <div class="topbar">
+            <h1 id="page-title"><b>Dashboard</b></h1>
+            <div class="admin-profile">
+                <span>Admin</span>
+            </div>
+        </div>
+        <div id="content-area">
+            <!-- Page content loads here -->
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
